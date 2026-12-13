@@ -1,0 +1,9 @@
+a=int(input())
+b=int(input())
+aone=b%10
+print(aone*a)
+aone=int((b/10)%10)
+print(aone*a)
+aone=int(b/100)
+print(aone*a)
+print(a*b)
