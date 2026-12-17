@@ -1,0 +1,8 @@
+a=int(input())
+b=int(input())
+c=int(input())
+print(a+b-c)
+aa=str(a)
+bb=str(b)
+s=int(aa+bb)
+print(s-c)
